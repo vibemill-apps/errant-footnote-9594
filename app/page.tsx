@@ -18,7 +18,7 @@ export default function Home() {
   const airports = [...new Set(incidents.map(i => i.airport))];
 
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-6 font-sans">
+    <main className="min-h-screen bg-slate-850 text-slate-100 p-4 md:p-6 font-sans">
       {/* Header */}
       <header className="mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div>
